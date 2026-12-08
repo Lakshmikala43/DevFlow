@@ -14,6 +14,9 @@ import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 @EnableJpaAuditing
 @EntityScan(basePackages = "com.devflow.model")
 @EnableJpaRepositories(basePackages = "com.devflow.repository")
+/**
+ * DevFlowApplication implementation.
+ */
 public class DevFlowApplication {
 
     public static void main(String[] args) {
