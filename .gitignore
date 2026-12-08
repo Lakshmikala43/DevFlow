@@ -56,3 +56,9 @@ logs/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# PRFlow security & environment ignores
+*.key
+*.pem
+__pycache__/
+.venv/
