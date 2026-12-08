@@ -4,6 +4,9 @@
  */
 import { User, Project, Task, Deliverable, Approval, ReleaseChecklistItem } from '../types/domain';
 
+/**
+ * WorkflowService_07 service/component implementation.
+ */
 export class WorkflowService_07 {
   private cache: Map<string, any> = new Map();
   private auditEvents: Array<{ timestamp: string; event: string; payload: any }> = [];
