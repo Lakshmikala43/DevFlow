@@ -12,6 +12,9 @@ import java.util.Map;
 @RestController
 @RequestMapping("/api/v1")
 @CrossOrigin(origins = "*")
+/**
+ * Controllers implementation.
+ */
 public class Controllers {
 
     private final ProjectService projectService;
