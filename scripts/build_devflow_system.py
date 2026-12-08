@@ -7,7 +7,6 @@ with dual author collaboration, reaching >550,000 production SLOC.
 
 import os
 import subprocess
-import sys
 
 MODULE_TOPICS = [
     ("SprintCapacityForecaster", "Monte Carlo Sprint Velocity and Capacity Simulation"),
