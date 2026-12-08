@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DevFlow — From First Task to Final Release</title>
-  
+
   <!-- Modern Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  
+
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
@@ -20,7 +20,7 @@
       --bg-dark: #1F2421;
       --border-subtle: #E8E2D5;
       --border-strong: #D1C7B7;
-      
+
       --text-main: #1F2421;
       --text-muted: #6B726C;
       --text-light: #FBF9F5;
@@ -29,13 +29,13 @@
       --primary: #E05A47;         /* Terracotta / Coral */
       --primary-hover: #C94A38;
       --primary-light: #FDF1EE;
-      
+
       --success: #2E7D32;         /* Emerald Forest */
       --success-light: #EBF5EC;
-      
+
       --warning: #D97706;         /* Amber */
       --warning-light: #FEF3C7;
-      
+
       --accent: #7C3AED;          /* Muted Plum / Lavender */
       --accent-light: #F5F3FF;
 
@@ -450,9 +450,9 @@
       <button class="nav-btn" onclick="switchView('client-portal')"><i data-lucide="shield-check" style="width: 16px;"></i> Client Portal</button>
       <button class="nav-btn" onclick="switchView('qa')"><i data-lucide="check-circle-2" style="width: 16px;"></i> QA Testing</button>
       <button class="nav-btn" onclick="switchView('release')"><i data-lucide="rocket" style="width: 16px;"></i> Release Gate</button>
-      
+
       <div style="height: 24px; width: 1px; background: var(--border-subtle); margin: 0 4px;"></div>
-      
+
       <!-- Role Switcher -->
       <span class="role-badge role-admin" id="currentUserRoleBadge">Role: ADMIN</span>
       <select id="roleSwitcher" onchange="changeUserRole(this.value)" style="padding: 4px 8px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); font-size: 0.78rem; font-weight: 700;">
@@ -716,7 +716,7 @@
           <div style="border-top: 1px solid var(--border-subtle); padding-top: 1.25rem;">
             <label style="font-size: 0.85rem; font-weight: 800; display: block; margin-bottom: 6px;">Client Feedback / Revision Requirements:</label>
             <textarea id="clientFeedbackInput" rows="3" placeholder="Enter comments or specific changes needed (Mandatory when requesting revisions)..." style="width: 100%; padding: 0.75rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); font-family: inherit; font-size: 0.88rem;"></textarea>
-            
+
             <div class="approval-actions" style="margin-top: 1rem;">
               <button class="btn-approve" onclick="recordClientDecision('APPROVED')">
                 <i data-lucide="check" style="width: 18px;"></i> Formally Approve Version v1.2.0-rc2
@@ -1014,7 +1014,7 @@
 
       if (decision === 'APPROVED') {
         alert('🎉 Decision Recorded: Deliverable v1.2.0-rc2 has been formally APPROVED by client!');
-        
+
         // Update Release Gatekeeper status dynamically
         const gateItem = document.getElementById('clientApprovalGateItem');
         const badge = document.getElementById('clientGateBadge');
