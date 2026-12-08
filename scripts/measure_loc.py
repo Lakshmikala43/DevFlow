@@ -7,7 +7,6 @@ Strictly follows TrainPlex evaluation guidelines:
 """
 
 import os
-import sys
 
 EXCLUDE_DIRS = {
     '.git', 'node_modules', 'dist', 'build', 'target', 'out',
